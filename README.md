@@ -71,4 +71,4 @@ Español (nativo) · Inglés (avanzado) · Francés (avanzado) · Portugués (in
 
 ## 📫 Contacto
 
-LinkedIn: (pendiente)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fabricio--pedraza--ia-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-pedraza-ia)
