@@ -20,7 +20,6 @@ Dirijo **IA FACIL BOLIVIA**, donde diseño y construyo para empresas aplicacione
 | [corrector-examenes-ia](https://github.com/iafacilbo/corrector-examenes-ia) | Corrige exámenes escaneados solo si cada nota tiene cita textual, criterio de rúbrica y suma recalculada; 361 pruebas | Claude Code · Python · YAML |
 | [modulo-competencias-digitales-ia](https://github.com/iafacilbo/modulo-competencias-digitales-ia) | Material completo de un módulo de maestría (21 h) sobre competencia digital docente e IA agéntica | HTML · Python · Gemini |
 | [segundo-cerebro-obsidian-ia](https://github.com/iafacilbo/segundo-cerebro-obsidian-ia) | Bóveda de Obsidian donde la IA mantiene un wiki de conocimiento (patrón LLM Wiki) con peaje cognitivo y repaso espaciado | Obsidian · Claude Code |
-| [analisis-libros-ia](https://github.com/iafacilbo/analisis-libros-ia) | Skill que analiza libros en 4 capas y busca contradicciones internas, con informe validado | Claude Code · Python |
 
 ### Automatización para empresas (casos de estudio)
 
