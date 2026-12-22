@@ -33,6 +33,7 @@ Estoy abierto a trabajo remoto. Dirijo **IA FACIL BOLIVIA**, donde diseño y con
 | [caso-cedimec-gestion-clinica](https://github.com/iafacilbo/caso-cedimec-gestion-clinica) | Agenda clínica con reserva atómica, asistente de WhatsApp que nunca diagnostica y panel de gerencia | Next.js 16 · Supabase RLS · Vercel |
 | [caso-guerreros-bolivia-torneo](https://github.com/iafacilbo/caso-guerreros-bolivia-torneo) | Plataforma de torneos: inscripciones, pesaje, llaves y resultados en vivo; 110 atletas y 166 combates en la 1.ª edición | Next.js 14 · Supabase · Netlify |
 | [caso-la-granja-gestion-ganadera](https://github.com/iafacilbo/caso-la-granja-gestion-ganadera) | Rediseño de una app ganadera: precio por kilo, cuadre del rodeo, modo sin conexión; 76 comprobaciones, 0 fallas | Ionic · Angular · Firebase |
+| [caso-tributo-restaurante-pos](https://github.com/iafacilbo/caso-tributo-restaurante-pos) | TRIBUTO: sistema de punto de venta y gestión para restaurantes que actualmente comercializo; mesas, pedidos, pantalla de cocina, división de cuentas, pagos y cierre de caja, además de recetas, costos y reportes, sobre Odoo Community 19.0 con módulos propios | Odoo 19 · Python · JavaScript (OWL) · PostgreSQL |
 
 ---
 

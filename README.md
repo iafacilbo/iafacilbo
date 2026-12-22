@@ -33,6 +33,7 @@ I run **IA FACIL BOLIVIA**, where I design and build AI-powered applications and
 | [caso-cedimec-gestion-clinica](https://github.com/iafacilbo/caso-cedimec-gestion-clinica) | Clinical scheduling with atomic booking, a WhatsApp assistant that never diagnoses and a management dashboard | Next.js 16 · Supabase RLS · Vercel |
 | [caso-guerreros-bolivia-torneo](https://github.com/iafacilbo/caso-guerreros-bolivia-torneo) | Tournament platform: registration, weigh-in, brackets and live results; 110 athletes and 166 matches in the 1st edition | Next.js 14 · Supabase · Netlify |
 | [caso-la-granja-gestion-ganadera](https://github.com/iafacilbo/caso-la-granja-gestion-ganadera) | Redesign of a cattle-ranch app: price per kilo, herd reconciliation, offline mode; 76 checks, 0 failures | Ionic · Angular · Firebase |
+| [caso-tributo-restaurante-pos](https://github.com/iafacilbo/caso-tributo-restaurante-pos) | TRIBUTO: point-of-sale and management system for restaurants that I am currently selling; tables, orders, kitchen display, bill splitting, payments and cash register closing, plus recipes, costs and reports, on Odoo Community 19.0 with custom modules | Odoo 19 · Python · JavaScript (OWL) · PostgreSQL |
 
 ---
 
